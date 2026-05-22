@@ -47,8 +47,16 @@ Is key = value
 4. **Cards**: Write minimum runnable programs to prove claims.
 5. **Ledgers**: Document intent in `checkins` and evidence in `checkouts`.
 6. **Automation**: Provide Makefile and shell runners.
+7. **Cleanup**: Execute `make clean` or manual removal of all generated binaries and temporary artifacts.
 
-## Part VI: Key Differences from Traditional Testing
+## Part VI: Cleanup Discipline
+
+SDD mandates a **"Leave No Trace"** policy for binary artifacts.
+- **Never leave your bins**: All compiled card executables in `tests/sdd/bin/` must be removed after the verification cycle.
+- **Automated Cleanup**: The `Makefile` must always provide a `clean` target that purges all generated artifacts.
+- **Environment Integrity**: Temporary files created during card execution (e.g., `test_state.json`, `test_cache/`) must be explicitly deleted by the card logic or the runner script.
+
+## Part VII: Key Differences from Traditional Testing
 
 | Aspect | Traditional | SDD |
 |--------|-------------|-----|

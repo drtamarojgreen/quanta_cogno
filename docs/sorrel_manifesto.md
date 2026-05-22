@@ -13,6 +13,7 @@
 2. Write minimal code
 3. Provide compile instructions
 4. Stop after the increment
+5. **Clean-Up Rule**: Never leave binary artifacts (bins) behind; always clean up the environment after execution.
 
 ### Three Agent Modes Within a Sip
 
